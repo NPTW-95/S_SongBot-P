@@ -1,0 +1,22 @@
+# Environment Variables (สำคัญมาก: ป้องกัน Token รั่วไหล)
+.env
+
+# Binary Executables & Downloads
+ffmpeg.exe
+ffmpeg_temp.zip
+ffmpeg_temp_extracted/
+bin/
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.venv/
+venv/
+env/
+
+# IDE & Logs
+.vscode/
+.idea/
+*.log
